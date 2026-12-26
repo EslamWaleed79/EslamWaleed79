@@ -7,7 +7,7 @@
 
 ### Current Focus
 
-- ** GP @ [UCIe-GP](https://github.com/UCIe-GP):** Architecting and verifying a **UCIe 3.0 / 4.0 Digital Logical Physical Layer (LogPHY)** targeting an `x16` Standard Package configuration — owning the **Sideband Bridge (`lclk` / RDI `lp_cfg`–`pl_cfg`)**, **800 MHz Always-On Sideband Controller**, **3-Lane CDC/RDC Architecture**, and cross-team interface integration.
+- **GP @ [UCIe-GP](https://github.com/UCIe-GP):** Architecting and verifying a **UCIe 3.0 / 4.0 Digital Logical Physical Layer (LogPHY)** targeting an `x16` Standard Package configuration — owning the **Sideband Bridge (`lclk` / RDI `lp_cfg`–`pl_cfg`)**, **800 MHz Always-On Sideband Controller**, **3-Lane CDC/RDC Architecture**, and cross-team interface integration.
 - **Verification & Architecture:** Building spec-traceable SystemVerilog packages, interfaces, SVA protocol assertions, and UVM testbenches for die-to-die chiplet interconnects.
 
 ---
